@@ -1,0 +1,5 @@
+{
+  "name": "Knowledge-Topics",
+  "description": "Knowledge topics with minimalist, immersive exploration of concepts powered by Gemini 3 Flash. Type a topic to generate 27 related concepts and explore them with search-grounded explanations.",
+  "requestFramePermissions": []
+}
